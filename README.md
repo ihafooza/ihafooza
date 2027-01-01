@@ -79,7 +79,16 @@ A 500-product storefront synced both ways with ERPNext, two WhatsApp bots runnin
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+**erpnext-mcp-server**
+
+An MCP server that lets an AI assistant inspect a live ERPNext site without a browser login — health, diagnosis, logs, orders, stock, backup age, open faults. Nine tools, read-only by default, with `restart` and SQL gated behind a flag on the server itself. Node, 55 tests.
+
+<a href="https://github.com/ihafooza/erpnext-mcp-server"><b>Repository →</b></a>
+
+</td>
+<td width="50%" valign="top">
 
 **frappe-arabic-tools**
 
@@ -88,7 +97,9 @@ Tafqeet — an invoice total written out in Arabic words, with the dual and plur
 <a href="https://github.com/ihafooza/frappe-arabic-tools"><b>Repository →</b></a>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **erpnext-runbook**
 
@@ -97,7 +108,7 @@ The operations notes I run ERPNext v15 by in production: backup and restore, upg
 <a href="https://github.com/ihafooza/erpnext-runbook"><b>Repository →</b></a>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **wp-rtl-polish**
 
