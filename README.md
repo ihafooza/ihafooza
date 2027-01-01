@@ -75,6 +75,40 @@ A 500-product storefront synced both ways with ERPNext, two WhatsApp bots runnin
 </tr>
 </table>
 
+### Open source
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**frappe-arabic-tools**
+
+Tafqeet — an invoice total written out in Arabic words, with the dual and plural forms Egyptian and Gulf tax invoices require — plus Arabic date formatting and an RTL invoice print format. Pure Python, 23 passing tests.
+
+<a href="https://github.com/ihafooza/frappe-arabic-tools"><b>Repository →</b></a>
+
+</td>
+<td width="33%" valign="top">
+
+**erpnext-runbook**
+
+The operations notes I run ERPNext v15 by in production: backup and restore, upgrading, monitoring, incident response, security hardening and a bench cheatsheet — written from the failures that actually cause downtime.
+
+<a href="https://github.com/ihafooza/erpnext-runbook"><b>Repository →</b></a>
+
+</td>
+<td width="33%" valign="top">
+
+**wp-rtl-polish**
+
+A single-file WordPress must-use plugin that fills the Arabic strings a theme's translation files miss and fixes the RTL layout problems themes ship with, without overriding translations that already exist.
+
+<a href="https://github.com/ihafooza/wp-rtl-polish"><b>Repository →</b></a>
+
+</td>
+</tr>
+</table>
+
 ### How I work
 
 - **Trace it to the cause.** A number that looks wrong is a symptom; I find the line that produced it.
