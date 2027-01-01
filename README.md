@@ -1,30 +1,90 @@
-# Ahmed Hafez
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ihafooza/ihafooza/main/assets/banner.svg" width="100%" alt="Ahmed Hafez — ERPNext / Frappe developer and systems administrator" />
+</div>
 
-**ERPNext / Frappe developer and systems administrator.** I build and run the software an e-commerce business actually depends on: the ERP, the storefront, the bots that talk to customers, and the servers underneath.
+<h3 align="center">I build and run the software an e-commerce business actually depends on.</h3>
 
-Founder of Hafooza Core. Currently running the full technical stack at [Tasawwq](https://www.tasawwq.com), an Egypt–UAE trading company.
+<p align="center">
+  <a href="https://www.tasawwq.com"><img src="https://img.shields.io/badge/Website-tasawwq.com-E00000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="mailto:ihafooza@outlook.sa"><img src="https://img.shields.io/badge/Email-ihafooza@outlook.sa-0B0E14?style=flat-square&logo=minutemailer&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Egypt-0B0E14?style=flat-square&logo=googlemaps&logoColor=white" alt="Egypt" />
+</p>
 
-## What I work with
+---
 
-**ERP & backend** — ERPNext v15, Frappe Framework, custom apps in Python and JavaScript, DocTypes, Server Scripts, print formats, REST APIs, webhooks.
+### About
 
-**Frontend** — JavaScript (ES6+), React, HTML/CSS, Arabic RTL interfaces.
+I run the full technical stack at [Tasawwq](https://www.tasawwq.com), an Egypt–UAE trading company: the ERPNext instance, the WooCommerce storefront, the WhatsApp automation that talks to customers and staff, and the Linux servers underneath all of it.
 
-**Data** — MariaDB, MySQL, relational design, query optimisation, migrations, backup and recovery.
+I work close to the business rather than behind a ticket queue. When a process breaks I trace it to the root — a checkout that double-submits, a stock count that drifts, a sync that silently returns 401 — and fix the cause, not the symptom.
 
-**Infrastructure** — Linux (Ubuntu), Docker, Nginx, Supervisor, PM2, Git, Cloudflare, Tailscale.
+Founder of **Hafooza Core**, building ERP and automation systems for small businesses.
 
-**Integrations** — WhatsApp automation, Telegram Bot API, n8n, OpenAI API, MCP servers, payment and shipping APIs.
+### Stack
 
-**Retail hardware** — CUPS thermal printing, barcode and label generation, RTSP camera streaming.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/ERPNext%20v15-0B0E14?style=flat-square&logo=frappe&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frappe%20Framework-0B0E14?style=flat-square" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Linux%20Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
+  <img src="https://img.shields.io/badge/WhatsApp%20Automation-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP%20Servers-0B0E14?style=flat-square" />
+</p>
 
-## Selected work
+### Selected work
 
-**[Tasawwq — ERPNext and WooCommerce operations](https://github.com/ihafooza/tasawwq-case-study)**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A 500-product storefront synced both ways with ERPNext, WhatsApp bots handling order confirmation and staff attendance, and a monitoring dashboard watching eleven classes of failure across the site, the ERP, the bots, the cameras and the network.
+**Tasawwq — ERPNext and WooCommerce operations**
 
-## Elsewhere
+A 500-product storefront synced both ways with ERPNext, two WhatsApp bots running order confirmation and staff attendance, and a monitoring dashboard watching eleven classes of failure across the site, the ERP, the bots, the cameras and the network.
 
-- Website: [tasawwq.com](https://www.tasawwq.com)
-- Email: ihafooza@outlook.sa
+<a href="https://github.com/ihafooza/tasawwq-case-study"><b>Read the case study →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+**What it took**
+
+- A custom Frappe app carrying the business logic, in Python and JavaScript
+- A sync designed around a CDN that blocks inbound API calls
+- Order creation made idempotent after tracing 17 of 31 cancellations to double-submits
+- Linux, Nginx, MariaDB, backups and a zero-trust network with no public attack surface
+
+</td>
+</tr>
+</table>
+
+### How I work
+
+- **Trace it to the cause.** A number that looks wrong is a symptom; I find the line that produced it.
+- **Prefer the boring fix.** A shared secret and a token check beats a clever workaround.
+- **Ship the unglamorous part too.** Backups, logs and a restart policy are part of the feature.
+- **Write it down.** The person after me should not have to reverse-engineer it.
+
+---
+
+<p align="center">
+  <i>Open to remote ERPNext / Frappe work and contract engagements.</i><br/>
+  <a href="mailto:ihafooza@outlook.sa">ihafooza@outlook.sa</a>
+</p>
