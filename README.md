@@ -90,6 +90,17 @@ An MCP server that lets an AI assistant inspect a live ERPNext site without a br
 </td>
 <td width="50%" valign="top">
 
+**whatsapp-order-bot**
+
+A WhatsApp order-confirmation bot on the official Cloud API: confirm, change the address, cancel, exactly one reminder inside business hours, and hand off to a human when someone asks a real question. Zero dependencies, 77 tests, runs a full demo conversation with no Meta account.
+
+<a href="https://github.com/ihafooza/whatsapp-order-bot"><b>Repository →</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **frappe-arabic-tools**
 
 Tafqeet — an invoice total written out in Arabic words, with the dual and plural forms Egyptian and Gulf tax invoices require — plus Arabic date formatting and an RTL invoice print format. Pure Python, 23 passing tests.
@@ -97,8 +108,6 @@ Tafqeet — an invoice total written out in Arabic words, with the dual and plur
 <a href="https://github.com/ihafooza/frappe-arabic-tools"><b>Repository →</b></a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **erpnext-runbook**
@@ -108,7 +117,9 @@ The operations notes I run ERPNext v15 by in production: backup and restore, upg
 <a href="https://github.com/ihafooza/erpnext-runbook"><b>Repository →</b></a>
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="100%" colspan="2" valign="top">
 
 **wp-rtl-polish**
 
